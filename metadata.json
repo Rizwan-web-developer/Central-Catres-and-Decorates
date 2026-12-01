@@ -1,0 +1,6 @@
+{
+  "name": "Central Caterers & Decor'e",
+  "description": "Luxury wedding catering, bespoke floral event decoration, and complete event management services in Karachi, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
